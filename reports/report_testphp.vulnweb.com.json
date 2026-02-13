@@ -1,0 +1,318 @@
+{
+    "target": "http://testphp.vulnweb.com",
+    "scan_time": "2026-02-13 15:07:38",
+    "results": {
+        "http://testphp.vulnweb.com/listproducts.php?cat=3": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=3": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=6": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/signup.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/secured/newuser.php",
+                    "input": "uuname",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                },
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=7": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/artists.php?artist=1": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/listproducts.php?cat=2": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/listproducts.php?cat=1": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/listproducts.php?cat=4": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/listproducts.php?artist=1": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/listproducts.php?artist=2": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/login.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/userinfo.php",
+                    "input": "uname",
+                    "payload": "\"'><script>VULS_XSS_TEST</script>",
+                    "severity": "LOW"
+                },
+                {
+                    "form_action": "http://testphp.vulnweb.com/userinfo.php",
+                    "input": "pass",
+                    "payload": "\"'><script>VULS_XSS_TEST</script>",
+                    "severity": "LOW"
+                },
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=4": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/index.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/guestbook.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/guestbook.php",
+                    "input": "name",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                },
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/artists.php?artist=2": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/listproducts.php?artist=3": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=1": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/categories.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/cart.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/artists.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/userinfo.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/userinfo.php",
+                    "input": "uname",
+                    "payload": "\"'><script>VULS_XSS_TEST</script>",
+                    "severity": "LOW"
+                },
+                {
+                    "form_action": "http://testphp.vulnweb.com/userinfo.php",
+                    "input": "pass",
+                    "payload": "\"'><script>VULS_XSS_TEST</script>",
+                    "severity": "LOW"
+                },
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=5": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/product.php?pic=2": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/artists.php?artist=3": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "http://testphp.vulnweb.com/disclaimer.php": {
+            "FORM_XSS": [
+                {
+                    "form_action": "http://testphp.vulnweb.com/search.php?test=query",
+                    "input": "searchFor",
+                    "payload": "<script>VULS_XSS_TEST</script>",
+                    "severity": "HIGH"
+                }
+            ]
+        },
+        "PORT_SCAN": {
+            "ip": "44.228.249.3",
+            "open_ports": [
+                80
+            ]
+        }
+    }
+}

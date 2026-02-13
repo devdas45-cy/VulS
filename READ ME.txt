@@ -1,0 +1,235 @@
+# VulS — Advanced Web Vulnerability Scanner
+
+## About
+
+VulS is a modular Python-based web vulnerability scanner designed to automate reconnaissance and detect common web application vulnerabilities such as:
+
+* SQL Injection (SQLi)
+* Cross-Site Scripting (XSS)
+* Form-based injection vulnerabilities
+* Open network ports
+
+It performs recursive crawling, parameter analysis, form extraction, payload injection, and generates both JSON and HTML reports.
+
+This tool is built for educational purposes, portfolio demonstration, and authorized security testing.
+
+---
+
+## Features
+
+* Recursive multi-threaded crawler
+* URL parameter SQL Injection detection
+* URL parameter XSS detection
+* Form detection and injection testing
+* Form-based SQLi detection
+* Form-based XSS detection
+* Built-in TCP port scanner
+* Modular CLI flag control
+* JSON and HTML report generation
+
+---
+
+# Installation
+
+Create virtual environment:
+
+ 
+python -m venv venv
+```
+
+Activate:
+
+Windows:
+
+ 
+venv\Scripts\activate
+```
+
+Linux / Kali:
+
+ 
+source venv/bin/activate
+```
+
+Install dependencies:
+
+ 
+pip install -r requirements.txt
+```
+
+---
+
+# Basic Usage
+
+ 
+python vuls.py -u http://example.com
+```
+
+---
+
+# CLI Flags and Options
+
+## Required Argument
+
+### -u, --url
+
+Target URL.
+
+Example:
+
+ 
+python vuls.py -u http://testphp.vulnweb.com
+```
+
+---
+
+## Optional Arguments
+
+### -d, --depth
+
+Set crawler depth (default: 2)
+
+ 
+python vuls.py -u http://example.com -d 3
+```
+
+### -t, --threads
+
+Set number of crawler threads (default: 5)
+
+ 
+python vuls.py -u http://example.com -t 10
+```
+
+---
+
+# Scan Control Flags
+
+### --no-port
+
+Disable port scanning
+
+ 
+python vuls.py -u http://example.com --no-port
+```
+
+### --no-sqli
+
+Disable URL-based SQL Injection detection
+
+ 
+python vuls.py -u http://example.com --no-sqli
+```
+
+### --no-xss
+
+Disable URL-based XSS detection
+
+ 
+python vuls.py -u http://example.com --no-xss
+```
+
+---
+
+# Form Scanning Flags
+
+Form scanning is disabled by default.
+
+### --forms
+
+Enable form detection
+
+ 
+python vuls.py -u http://example.com --forms
+```
+
+---
+
+### --form-sqli
+
+Enable SQL Injection testing in forms
+
+ 
+python vuls.py -u http://example.com --forms --form-sqli
+```
+
+---
+
+### --no-form-sqli
+
+Disable form SQL Injection testing
+
+ 
+python vuls.py -u http://example.com --forms --no-form-sqli
+```
+
+---
+
+### --form-xss
+
+Enable XSS testing in forms
+
+ 
+python vuls.py -u http://example.com --forms --form-xss
+```
+
+---
+
+### --no-form-xss
+
+Disable form XSS testing
+
+ 
+python vuls.py -u http://example.com --forms --no-form-xss
+```
+
+---
+
+# Example Commands
+
+Basic scan:
+
+ 
+python vuls.py -u http://testphp.vulnweb.com
+```
+
+Full scan with form testing:
+
+ 
+python vuls.py -u http://testphp.vulnweb.com --forms --form-sqli --form-xss
+```
+
+Custom depth and threads:
+
+ 
+python vuls.py -u http://testphp.vulnweb.com -d 3 -t 10
+```
+
+Disable port scanning:
+
+ 
+python vuls.py -u http://testphp.vulnweb.com --no-port
+```
+
+---
+
+# Reports
+
+After scan completion, reports are generated in:
+
+* JSON format (machine-readable)
+* HTML format (human-readable)
+
+---
+
+# Disclaimer
+
+This tool is intended for:
+
+* Educational use
+* Security research
+* Authorized penetration testing
+
+Do NOT scan systems without permission. Unauthorized scanning may be illegal.
+
+---
